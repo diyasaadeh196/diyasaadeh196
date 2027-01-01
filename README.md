@@ -9,7 +9,13 @@ B.Sc. in Computer Information Systems — Tafila Technical University
 
 ---
 
-### Featured Public Releases
+### Featured Release — Harmony Taskbar v1.0.0
+
+<div align="center">
+  <a href="https://github.com/diyasaadeh196/harmony-taskbar">
+    <img src="https://raw.githubusercontent.com/diyasaadeh196/harmony-taskbar/main/docs/images/harmony-banner.gif" alt="Harmony Taskbar Animated Banner" width="520" />
+  </a>
+</div>
 
 - **[Harmony Taskbar](https://github.com/diyasaadeh196/harmony-taskbar)** — Native Rust & Direct2D Windows 11 floating frosted-glass taskbar, Quick Settings, DPAPI-encrypted clipboard vault (OCR & QR), AI coding-agent monitors, and offline Islamic Center across 40 RTL languages.  
   👉 **[Download Harmony Taskbar v1.0.0 (harmony.exe)](https://github.com/diyasaadeh196/harmony-taskbar/releases/latest)**
@@ -19,7 +25,7 @@ B.Sc. in Computer Information Systems — Tafila Technical University
 ---
 
 ### What I Build
-- **Multi-Tenant Enterprise SaaS & ERP** — PostgreSQL FORCE RLS & Schema-per-Tenant isolation, NestJS, Fastify, Next.js 15, JoFotara UBL 2.1 e-invoicing, HIPAA/PDPL field encryption
+- **Multi-Tenant Enterprise SaaS & ERP** — PostgreSQL `FORCE RLS` & Schema-per-Tenant isolation, NestJS, Fastify, Next.js 15, JoFotara UBL 2.1 e-invoicing, HIPAA/PDPL field encryption
 - **FinTech & Quantitative Analytics** — Real-time WebSocket trading engines, DBSCAN S/R clustering, look-ahead-free backtesting, Python / TypeScript
 - **Native Desktop & Cross-Platform Apps** — Rust + Direct2D/DirectComposition Windows 11 shells, Electron, Kotlin Android 15 (SDK 35), Capacitor offline PWAs
 
